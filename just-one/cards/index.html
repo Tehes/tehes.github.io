@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>Cluenique</title>
+    <link rel="canonical" href="https://tehes.github.io/cluenique/?mode=cards">
+    <script>
+        const target = new URL("/cluenique/" + location.search + location.hash, location.origin);
+        target.searchParams.set("mode", "cards");
+        location.replace(target.href);
+    </script>
+    <noscript>
+        <meta http-equiv="refresh" content="0; url=/cluenique/?mode=cards">
+    </noscript>
+</head>
+<body>
+    <a href="/cluenique/?mode=cards">Cluenique im Kartenmodus öffnen</a>
+</body>
+</html>
